@@ -19,8 +19,8 @@ command line and graphical user interfaces, and the Blender application programm
 
 This course will use writing to support learning in the following ways.
 
-* Use writing to support the attainment of skills and conceptual knowledge. <br>Students maintain a learning history, which is a written record of what one read, thought about and experimented with when trying to develop a new skill needed to solve a problem.
-* Use writing to support problem solving tasks. <br>Students write documentation as part of the process of solving computer programming problems.
+* Use writing to support the attainment of skills and conceptual knowledge. <br>_Students maintain a learning history, which is a written record of what one read, thought about and experimented with when trying to develop a new skill needed to solve a problem._
+* Use writing to support problem solving tasks. <br>_Students write documentation as part of the process of solving computer programming problems._
 
 Students maintain a personal wiki to develop their writing skills,
 which they format using Markdown syntax.
