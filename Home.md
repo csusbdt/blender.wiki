@@ -26,7 +26,7 @@ Students maintain a personal wiki to develop their writing skills,
 which they format using Markdown syntax.
 They may optionally maintain source code in a Git repository.
 
-_Scientific approach_
+_Scientific Approach_
 
 The course will encourage and guide students to learn through the application of the scientific method to personal learning tasks.  Easy-to-knock-off experiments tempt the learner into guessing. In contrast, carefully designed experiments should lead to improvements in conceptual understanding. To gain this benefit, students need to formulate clear hypotheses based on their conceptual models before running a computer programming experiment. If the outcome of the experiment is contrary to the prediction, the student needs to adjust their conceptual models.
 
