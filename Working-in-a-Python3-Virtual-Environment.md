@@ -23,14 +23,4 @@ To work in the environment, activate the environment as follows.
 source env/bin/activate
 ~~~
 
-After activation, Python modules will be installed into _env_.
-Specifically, the following commands will store the Python-Markdown module
-under _env/lib/python3.6/site-packages_.
-
-~~~
-git clone git@github.com:csusbdt/Python-Markdown.git
-cd Python-Markdown
-python setup.py install
-~~~
-
-Note that the command `python` will run Python3 after activation.
+After activation, the command `python` will run Python3 and Python modules will be installed into _env_.
