@@ -24,3 +24,6 @@ source env/bin/activate
 ~~~
 
 After activation, the command `python` will run Python3 and Python modules will be installed into _env_.
+
+Each time you open a new terminal window to work on your project, you will need to run `source env/bin/activate`
+to activate the Python3 environment.
