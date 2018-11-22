@@ -13,10 +13,11 @@ command line and graphical user interfaces, and the Blender application programm
 
 ## Notes
 
-* [[Hot Keys]]
-* [[Blend Files]]
-* [[Running Scripts]]
-* [[Rendering Video]]
+* [[Hot Keys]] 
+* [[Blend Files]] 
+* [[Running Scripts]] 
+* [[Rendering Video]] 
+
 
 * [[Blender Notes]]
 
