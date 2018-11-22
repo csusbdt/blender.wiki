@@ -9,17 +9,6 @@
 * [Blender Hot Keys](https://en.wikibooks.org/wiki/Blender_3D:_HotKeys/All)
 * [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html)
 
-## Running scripts
-
-To run an external file from the Blender Python console:
-
-~~~
-filename = "/full/path/to/myscript.py"
-exec(compile(open(filename).read(), filename, 'exec'))
-~~~
-
-This was taken from [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html).
-
 ## Rendering video, key frame approach
 
 I developed the following script to show one way to generate animation by setting key frames.
