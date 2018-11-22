@@ -14,6 +14,7 @@ command line and graphical user interfaces, and the Blender application programm
 ## Notes
 
 * [[Hot Keys]]
+* [[Blend Files]]
 * [[Blender Notes]]
 
 ## Pedagogy
