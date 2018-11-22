@@ -16,6 +16,7 @@ command line and graphical user interfaces, and the Blender application programm
 * [[Hot Keys]]
 * [[Blend Files]]
 * [[Running Scripts]]
+* [[Rendering Video]]
 
 * [[Blender Notes]]
 
