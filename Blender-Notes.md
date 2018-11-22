@@ -9,19 +9,7 @@
 * [Blender Hot Keys](https://en.wikibooks.org/wiki/Blender_3D:_HotKeys/All)
 * [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html)
 
-## Hot Keys
-
-|  hot key  | action                        |
-|-----------|-------------------------------|
-| SHIFT-F4  | select Console view           |
-| SHIFT-F5  | select 3D view                |
-| SHIFT-F9  | select Outliner view          |
-| SHIFT-F11 | select Text view              |
-| F12       | render (what the camera sees) |
-| Alt-P     | render animation              |
-
-
-## Blend-files
+## Blend Files
 
 There is a concern I read about in
 [Data System > Relative Paths](https://docs.blender.org/manual/en/dev/data_system/files/relative_paths.html)
