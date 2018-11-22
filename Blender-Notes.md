@@ -9,6 +9,8 @@
 * [Blender Hot Keys](https://en.wikibooks.org/wiki/Blender_3D:_HotKeys/All)
 * [Tips and Tricks](https://docs.blender.org/api/blender_python_api_2_59_2/info_tips_and_tricks.html)
 
+## Hot Keys
+
 |  hot key  | action                        |
 |-----------|-------------------------------|
 | SHIFT-F4  | select Console view           |
