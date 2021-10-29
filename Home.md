@@ -2,8 +2,7 @@
 
 Learn to automate Blender using the Python scripting language.
 Topics include language syntax, basic data types, control flow, functions, classes, data structures,
-command line and graphical user interfaces, and the Blender application programming interface (APIs). 
-(3 units)
+command line and graphical user interfaces, and the Blender application programming interface (APIs).
 
 ## Course Activities
 
