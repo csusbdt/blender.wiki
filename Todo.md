@@ -1,3 +1,10 @@
 * [alembic in blender](https://www.blender.org/features/pipeline/)
 * [alembic](https://alembic.sqlalchemy.org/en/latest/)
 * [SQLAcademy](https://www.sqlalchemy.org/)
+
+## SQLAcademy 
+
+* Works with Python.
+* Provides an ORM framework.
+* The `mapper()` function maps Python classes to database tables or views.
+
