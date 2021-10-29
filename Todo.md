@@ -7,4 +7,5 @@
 * Works with Python.
 * Provides an ORM framework.
 * The `mapper()` function maps Python classes to database tables or views.
+* Supports SQLite, Postgresql, MySQL, and others.
 
