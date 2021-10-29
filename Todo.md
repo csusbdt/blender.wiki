@@ -1,6 +1,8 @@
 * [alembic in blender](https://www.blender.org/features/pipeline/)
 * [alembic](https://alembic.sqlalchemy.org/en/latest/)
+    * [docs](https://alembic.sqlalchemy.org/en/latest/)
 * [SQLAcademy](https://www.sqlalchemy.org/)
+    * [docs](https://www.sqlalchemy.org/library.html)
 
 ## SQLAcademy 
 
