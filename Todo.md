@@ -1,8 +1,10 @@
 * [alembic in blender](https://www.blender.org/features/pipeline/)
-* [alembic](https://alembic.sqlalchemy.org/en/latest/)
-    * [docs](https://alembic.sqlalchemy.org/en/latest/)
-* [SQLAcademy](https://www.sqlalchemy.org/)
-    * [docs](https://www.sqlalchemy.org/library.html)
+    * [alembic](https://alembic.sqlalchemy.org/en/latest/)
+        * [docs](https://alembic.sqlalchemy.org/en/latest/)
+    * [SQLAcademy](https://www.sqlalchemy.org/)
+        * [docs](https://www.sqlalchemy.org/library.html)
+* Need to study [drivers](https://docs.blender.org/manual/en/2.80/animation/drivers/index.html)
+
 
 ## SQLAcademy 
 
