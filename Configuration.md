@@ -1,4 +1,4 @@
-In order to launch blender from a git-bash terminal in Windows, I added the following `~/.bashrc`
+In order to launch blender from a git-bash terminal in Windows, I added the following to `~/.bashrc`
 
 ```
 alias code="/c/Users/csusb/AppData/Local/Programs/Microsoft\ VS\ Code/Code.exe"
