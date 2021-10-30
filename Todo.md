@@ -6,6 +6,8 @@
 * Need to study [drivers](https://docs.blender.org/manual/en/2.80/animation/drivers/index.html)
 * [UPBGE](https://upbge.org/)
     * [Blender Game Engine](https://www.youtube.com/watch?v=cBhEgQVpv2M)
+* [Blender Docs](https://docs.blender.org/)
+    * [Developer Wiki](https://wiki.blender.org/wiki/Main_Page)
 
 
 ## SQLAcademy 
