@@ -7,5 +7,7 @@ alias blender="/C/Program\ Files/Blender\ Foundation/Blender\ 2.93/blender.exe"
 PATH=$PATH:blender
 ```
 
-__Turn on Python Tooltips `User Preferences > Interface`__
+__Turn on Python Tooltips:__ 
+
+`User Preferences > Interface`
 
