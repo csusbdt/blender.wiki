@@ -8,7 +8,7 @@
     * [Blender Game Engine](https://www.youtube.com/watch?v=cBhEgQVpv2M)
 * [Blender Docs](https://docs.blender.org/)
     * [Developer Wiki](https://wiki.blender.org/wiki/Main_Page)
-
+* [Python 3 docs](https://docs.python.org/3/)
 
 ## SQLAcademy 
 
